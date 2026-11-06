@@ -1,5 +1,5 @@
 import type { AuditResult } from '../../src/core/audit.ts';
-import { CallLedger, type LedgerRow } from '../../src/core/callledger/ledger.ts';
+import type { CallLedger, LedgerRow } from '../../src/core/callledger/ledger.ts';
 import { choiceOutputBound, priceFor } from '../../src/core/callledger/prices.ts';
 import { MAX_OUTPUT_TOKENS } from '../../src/core/explain/limits.ts';
 import { buildPrompt, buildTypeSafeRequest, type TriageArm } from '../../src/core/explain/prompt.ts';
