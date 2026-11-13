@@ -14,7 +14,7 @@ This folder is the product Git repository. Keep product code and concise product
 
 ## Factory startup
 
-Logical project: bolt-spreadsheet-auditor. Read the canonical skill at `C:\Users\Roy Harden\OneDrive\PJ-OD\skills\skills-bts\software-factory\SKILL.md` before factory work. The short ownership handoff is [docs/PHASE-B-HANDOFF.md](docs/PHASE-B-HANDOFF.md). Product code stays in this repository. Private transcripts stay in the outer shell and are not committed here.
+Logical project: bolt-spreadsheet-auditor. Read the canonical skill at `C:\Users\Roy Harden\OneDrive\PJ-OD\skills\skills-bts\software-factory\SKILL.md` before factory work. The historical phase B handoff is [docs/PHASE-B-HANDOFF.md](docs/PHASE-B-HANDOFF.md). The current continuation pointer is [docs/CONVERSION-CONTINUATION.md](docs/CONVERSION-CONTINUATION.md): SoftwareFactory 0.1.1, live service `http://127.0.0.1:24308`, epoch 3, project `bolt-spreadsheet-auditor`, DL session `93b2e8f0-a102-4e49-80a5-c8f124bad849`, RV session `6a68df15-c7c9-4fd6-9fa6-177f650ccdbb`, INT session `8c2d3a18-2f75-4a57-a310-d1c606ac2d13`. Continuation command and S0–S5 on-demand profiles are in that file. Run only the needed target. Product code stays in this repository. Private transcripts stay in the outer shell and are not committed here.
 
 <!-- xexport-auto:begin -->
 ## Chat autosave
