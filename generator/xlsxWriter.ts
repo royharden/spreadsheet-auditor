@@ -75,7 +75,7 @@ export function writeXlsx(source: WorkbookSource): Uint8Array {
   if (source.sheets.length === 0) throw new Error('A workbook needs a sheet.');
   const names = new Set<string>();
   for (const sheet of source.sheets) {
-    if (!sheet.name || sheet.name.length > 31 || /[\\/?*\[\]:]/.test(sheet.name)) throw new Error('Invalid sheet name.');
+    if (!sheet.name || sheet.name.length > 31 || /[\\/?*[\]:]/.test(sheet.name)) throw new Error('Invalid sheet name.');
     if (names.has(sheet.name.toLowerCase())) throw new Error('Duplicate sheet name.');
     names.add(sheet.name.toLowerCase());
   }
